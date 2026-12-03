@@ -31,3 +31,5 @@ Unsplash collection: https://unsplash.com/collections/HQa78lyhtj4 (2026-12-03 Ho
 **Unsplash lacked:** 1886 spring training, 1887 Army and Navy Hospital, 1915 Fordyce, 1916 Superior, 1987 Bathhouse Row wide shot, 2013 brewery, night skyline.
 
 **Verification notes:** 1875/1924 Arlington, 1886 White Stockings, 1887 hospital, 1915 Fordyce, 1916 Superior, 216 ft tower opened 1983 confirmed from Wikipedia/NPS/Encyclopedia of Arkansas. 1804, 1832, 1921, 1922, 1987, 2013 are well-established but were not fetched this run (Wikipedia blocked) — double-check if dropping facts.
+
+**Ending photos:** photos/2026-12-03-hot-springs-commons2/ (Commons: "Hot Springs, Arkansas at night", "Hot Springs National Park sunset").
