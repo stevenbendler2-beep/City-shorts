@@ -32,3 +32,13 @@ Unsplash collection: https://unsplash.com/collections/sm2WUeLTwSk (2026-12-05 Wi
 **Verification notes (Wikipedia: Timeline/History of Wichita, Keeper of the Plains, Kansas Aviation Museum, Wichita-Sedgwick County Historical Museum, Old Cowtown; WSU Pizza Hut page):** Chisholm trading post 1864; incorporated 1870; rail link late 1872; City Hall built 1889–1892; White Castle 1921; "Air Capital" title officially accorded 1929; airport terminal dedicated 31 March 1935; Pizza Hut 1958; Century II opened 1969; Keeper erected 1974, 44 ft; raised on 30-ft rock promontory in 2006; Intrust Bank Arena 2010. Spare fact if needed: 1922 Orpheum Theatre opens.
 
 **Commons vetting (first pass, photos/2026-12-05-wichita-commons/):** REJECT the "Wichita-Sedgwick County Historical Museum" hits (they are 1967 protest photos), the White Castle hits (floor plans + a Detroit store — look-alike), and the "Wichita Kansas 1870s" portrait hits (people, not landmarks). Usable: Travel Air 4000 / D4D (1929), Kansas Aviation Museum B-47 + Doc's hangar (1935 aviation b-roll), Century II.jpg + Wichita pan (1969), Intrust Bank Arena (2010). Second request (commons2) retries Old Cowtown, City Hall, first Pizza Hut, the 1935 terminal, plus spare facts 1922 Orpheum Theatre and 1890 Sedgwick County Courthouse. If White Castle has no valid photo, drop the 1921 fact.
+
+**Commons second pass (photos/2026-12-05-wichita-commons2/) — final photo map for the render:**
+- 1870 / 1872 Cowtown: Darius Sales Munger House in Cowtown Wichita
+- 1890 (spare): Sedgwick County Courthouse.jpg — caption "1890: Sedgwick County's grand stone courthouse is built" (REJECT the Post Office/Federal Building hit for this fact)
+- 1892 City Hall: Wichita City Hall.jpg (REJECT the "Hall Seat" drawings)
+- 1922 (spare): Orpheum marquee.jpg — caption "1922: The grand Orpheum Theatre lights up downtown" (lobby shot may not be Wichita — skip it)
+- 1935 terminal: KAM snow 1200.jpg / Kansas Aviation Museum - 50797451461 / 50797570242
+- Ending alternates: Downtown ICT Night.jpg, Wichitanightskyline.jpg
+- REJECT all "First Pizza Hut building" hits (Manila street scenes).
+- No valid photo found for 1921 White Castle or 1958 first Pizza Hut: if the render needs to drop facts, drop these two and use the 1890 courthouse and 1922 Orpheum spares (the hook still works as narration-free text).
