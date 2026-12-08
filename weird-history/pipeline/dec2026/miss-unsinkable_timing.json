@@ -1,0 +1,53 @@
+{
+ "timing": [
+  {
+   "text": "One woman survived the Titanic, and then its sister ship sank under her too.",
+   "q": 2,
+   "start": 0.35,
+   "end": 5.023375
+  },
+  {
+   "text": "Violet Jessop worked as a stewardess on ocean liners.",
+   "q": 0,
+   "start": 5.523375,
+   "end": 9.17175
+  },
+  {
+   "text": "In 1911, she was aboard the Olympic when it crashed into a warship. It made it back to port.",
+   "q": 1,
+   "start": 9.67175,
+   "end": 15.997041666666666
+  },
+  {
+   "text": "The next year, she was working on the Titanic.",
+   "q": 2,
+   "start": 16.497041666666668,
+   "end": 19.14091666666667
+  },
+  {
+   "text": "She survived the sinking in lifeboat sixteen.",
+   "q": 2,
+   "start": 19.64091666666667,
+   "end": 22.162333333333336
+  },
+  {
+   "text": "Then in 1916, she was a nurse on the Britannic, the third sister ship, when it hit a mine.",
+   "q": 3,
+   "start": 22.662333333333336,
+   "end": 28.674083333333336
+  },
+  {
+   "text": "She jumped from her lifeboat and was pulled under, but she made it out alive.",
+   "q": 3,
+   "start": 29.174083333333336,
+   "end": 33.48104166666667
+  },
+  {
+   "text": "People started calling her Miss Unsinkable.",
+   "q": 0,
+   "start": 33.98104166666667,
+   "end": 36.456583333333334
+  }
+ ],
+ "total": 37.556583333333336
+}

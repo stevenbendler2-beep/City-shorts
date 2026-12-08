@@ -1,0 +1,53 @@
+{
+ "timing": [
+  {
+   "text": "There's a six-hundred-year-old book that nobody on Earth can read.",
+   "q": 0,
+   "start": 0.35,
+   "end": 4.196666666666666
+  },
+  {
+   "text": "It's called the Voynich manuscript, after the book dealer who bought it in 1912.",
+   "q": 0,
+   "start": 4.696666666666666,
+   "end": 10.087791666666666
+  },
+  {
+   "text": "It's full of drawings of plants that don't seem to exist.",
+   "q": 1,
+   "start": 10.587791666666666,
+   "end": 13.682416666666667
+  },
+  {
+   "text": "There are star charts, strange diagrams, and page after page of an unknown script.",
+   "q": 2,
+   "start": 14.182416666666667,
+   "end": 19.842375
+  },
+  {
+   "text": "Codebreakers, linguists, and scientists have all tried to crack it.",
+   "q": 0,
+   "start": 20.342375,
+   "end": 24.086708333333334
+  },
+  {
+   "text": "Some thought it was a modern fake, but carbon dating put its pages in the early fourteen hundreds.",
+   "q": 1,
+   "start": 24.586708333333334,
+   "end": 30.456583333333334
+  },
+  {
+   "text": "Today, it's kept at a rare book library at Yale University.",
+   "q": 3,
+   "start": 30.956583333333334,
+   "end": 34.81370833333334
+  },
+  {
+   "text": "And still, no one can read a single word.",
+   "q": 2,
+   "start": 35.31370833333334,
+   "end": 37.792208333333335
+  }
+ ],
+ "total": 38.892208333333336
+}

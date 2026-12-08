@@ -1,0 +1,53 @@
+{
+ "timing": [
+  {
+   "text": "In 1940, a bridge in Washington twisted itself apart in the wind.",
+   "q": 0,
+   "start": 0.35,
+   "end": 5.280125
+  },
+  {
+   "text": "The Tacoma Narrows Bridge opened that July, and from day one it bounced.",
+   "q": 1,
+   "start": 5.780125,
+   "end": 10.346250000000001
+  },
+  {
+   "text": "Drivers nicknamed it Galloping Gertie, and people drove over just for the ride.",
+   "q": 1,
+   "start": 10.846250000000001,
+   "end": 15.702291666666667
+  },
+  {
+   "text": "On November seventh, winds of about forty miles an hour hit it.",
+   "q": 3,
+   "start": 16.202291666666667,
+   "end": 20.184833333333334
+  },
+  {
+   "text": "The road started twisting like a ribbon.",
+   "q": 3,
+   "start": 20.684833333333334,
+   "end": 22.864083333333333
+  },
+  {
+   "text": "Then the middle of the bridge tore loose and crashed into the water.",
+   "q": 0,
+   "start": 23.364083333333333,
+   "end": 27.067208333333333
+  },
+  {
+   "text": "No people died. The only victim was a dog named Tubby, left in a car.",
+   "q": 0,
+   "start": 27.567208333333333,
+   "end": 32.657375
+  },
+  {
+   "text": "The disaster changed how engineers design bridges forever.",
+   "q": 2,
+   "start": 33.157375,
+   "end": 37.050875000000005
+  }
+ ],
+ "total": 38.150875
+}

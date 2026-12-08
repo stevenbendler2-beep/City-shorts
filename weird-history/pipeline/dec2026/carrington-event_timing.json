@@ -1,0 +1,47 @@
+{
+ "timing": [
+  {
+   "text": "In 1859, the sun hit Earth with a storm so strong that telegraph lines threw sparks.",
+   "q": 3,
+   "start": 0.35,
+   "end": 6.727166666666666
+  },
+  {
+   "text": "Astronomer Richard Carrington was sketching sunspots when he saw a blinding flash of light.",
+   "q": 0,
+   "start": 7.227166666666666,
+   "end": 12.736833333333333
+  },
+  {
+   "text": "It was a massive solar flare.",
+   "q": 3,
+   "start": 13.236833333333333,
+   "end": 14.850083333333334
+  },
+  {
+   "text": "Hours later, the northern lights blazed so bright that people in the Caribbean could see them.",
+   "q": 1,
+   "start": 15.350083333333334,
+   "end": 20.63025
+  },
+  {
+   "text": "Some people woke up thinking it was morning.",
+   "q": 1,
+   "start": 21.13025,
+   "end": 23.3185
+  },
+  {
+   "text": "Telegraph operators got shocked, and some machines kept working even after they unplugged the batteries.",
+   "q": 2,
+   "start": 23.8185,
+   "end": 30.122083333333332
+  },
+  {
+   "text": "Scientists say a storm like that today could knock out power grids across the planet.",
+   "q": 1,
+   "start": 30.622083333333332,
+   "end": 35.66283333333333
+  }
+ ],
+ "total": 36.76283333333333
+}

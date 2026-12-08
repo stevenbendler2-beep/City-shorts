@@ -1,0 +1,47 @@
+{
+ "timing": [
+  {
+   "text": "One man was struck by lightning seven times, and survived every one.",
+   "q": 1,
+   "start": 0.35,
+   "end": 4.610958333333333
+  },
+  {
+   "text": "Roy Sullivan was a park ranger in Shenandoah National Park in Virginia.",
+   "q": 0,
+   "start": 5.110958333333333,
+   "end": 10.18675
+  },
+  {
+   "text": "The first strike hit him in 1942 and burned off a toenail.",
+   "q": 1,
+   "start": 10.68675,
+   "end": 15.015875000000001
+  },
+  {
+   "text": "Another one set his hair on fire. Another knocked him out of his truck.",
+   "q": 2,
+   "start": 15.515875000000001,
+   "end": 19.605333333333334
+  },
+  {
+   "text": "By 1977, he'd been hit seven times, a world record.",
+   "q": 1,
+   "start": 20.105333333333334,
+   "end": 24.554041666666667
+  },
+  {
+   "text": "People started keeping their distance from him during storms.",
+   "q": 0,
+   "start": 25.054041666666667,
+   "end": 28.372416666666666
+  },
+  {
+   "text": "Two of his ranger hats, scorched by lightning, ended up on display in Guinness World Records exhibits.",
+   "q": 3,
+   "start": 28.872416666666666,
+   "end": 35.47541666666667
+  }
+ ],
+ "total": 36.57541666666667
+}

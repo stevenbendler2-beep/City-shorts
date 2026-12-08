@@ -1,0 +1,53 @@
+{
+ "timing": [
+  {
+   "text": "Divers found a two-thousand-year-old computer in a shipwreck.",
+   "q": 0,
+   "start": 0.35,
+   "end": 3.828125
+  },
+  {
+   "text": "In 1900, Greek sponge divers sheltering from a storm near the island of Antikythera found an ancient wreck.",
+   "q": 2,
+   "start": 4.328125,
+   "end": 12.109458333333333
+  },
+  {
+   "text": "They brought up bronze statues, pottery, and a lump of corroded bronze and wood that nobody paid attention to.",
+   "q": 3,
+   "start": 12.609458333333333,
+   "end": 19.562041666666666
+  },
+  {
+   "text": "Then someone spotted a gear wheel inside it.",
+   "q": 1,
+   "start": 20.062041666666666,
+   "end": 22.527708333333333
+  },
+  {
+   "text": "X-rays later revealed about thirty bronze gears, with teeth cut by hand.",
+   "q": 1,
+   "start": 23.027708333333333,
+   "end": 27.851916666666668
+  },
+  {
+   "text": "It tracked the sun and the moon, and it could predict eclipses.",
+   "q": 0,
+   "start": 28.351916666666668,
+   "end": 31.950666666666667
+  },
+  {
+   "text": "Nothing that complex would be built again for more than a thousand years.",
+   "q": 1,
+   "start": 32.45066666666667,
+   "end": 36.85204166666667
+  },
+  {
+   "text": "Scientists call it the world's oldest computer.",
+   "q": 0,
+   "start": 37.35204166666667,
+   "end": 40.001541666666675
+  }
+ ],
+ "total": 41.10154166666667
+}

@@ -1,0 +1,53 @@
+{
+ "timing": [
+  {
+   "text": "In 1918, a pigeon saved almost two hundred American soldiers.",
+   "q": 0,
+   "start": 0.35,
+   "end": 5.2459999999999996
+  },
+  {
+   "text": "During World War One, a battalion was trapped in France's Argonne Forest, surrounded by enemy troops.",
+   "q": 3,
+   "start": 5.7459999999999996,
+   "end": 12.672125
+  },
+  {
+   "text": "Then their own army started shelling them by mistake.",
+   "q": 1,
+   "start": 13.172125,
+   "end": 16.179666666666666
+  },
+  {
+   "text": "They had one hope left, a carrier pigeon named Cher Ami.",
+   "q": 2,
+   "start": 16.679666666666666,
+   "end": 20.298375
+  },
+  {
+   "text": "It flew through gunfire and was shot in the chest, but it kept flying.",
+   "q": 2,
+   "start": 20.798375,
+   "end": 24.932541666666665
+  },
+  {
+   "text": "The message got through, and the shelling stopped.",
+   "q": 1,
+   "start": 25.432541666666665,
+   "end": 27.936833333333333
+  },
+  {
+   "text": "One hundred ninety-four men survived. Cher Ami lost a leg, and France awarded the bird a medal.",
+   "q": 0,
+   "start": 28.436833333333333,
+   "end": 34.81308333333333
+  },
+  {
+   "text": "You can still see Cher Ami today at the Smithsonian.",
+   "q": 0,
+   "start": 35.31308333333333,
+   "end": 38.092
+  }
+ ],
+ "total": 39.192
+}

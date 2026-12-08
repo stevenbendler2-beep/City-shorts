@@ -1,0 +1,53 @@
+{
+ "timing": [
+  {
+   "text": "In 1752, Britain deleted eleven days from the calendar.",
+   "q": 2,
+   "start": 0.35,
+   "end": 4.839874999999999
+  },
+  {
+   "text": "People went to bed on Wednesday, September second, and woke up on Thursday, September fourteenth.",
+   "q": 3,
+   "start": 5.339874999999999,
+   "end": 11.154458333333332
+  },
+  {
+   "text": "Britain was still using the old Julian calendar, which had slowly drifted out of step with the sun.",
+   "q": 1,
+   "start": 11.654458333333332,
+   "end": 17.477625
+  },
+  {
+   "text": "Most of Europe had already switched to the Gregorian calendar.",
+   "q": 1,
+   "start": 17.977625,
+   "end": 21.360416666666666
+  },
+  {
+   "text": "Some people grumbled that eleven days had been stolen from their lives.",
+   "q": 0,
+   "start": 21.860416666666666,
+   "end": 26.11145833333333
+  },
+  {
+   "text": "The American colonies skipped those days too.",
+   "q": 3,
+   "start": 26.61145833333333,
+   "end": 29.054583333333333
+  },
+  {
+   "text": "The same law moved New Year's Day from March twenty-fifth to January first.",
+   "q": 2,
+   "start": 29.554583333333333,
+   "end": 34.282
+  },
+  {
+   "text": "So tonight at midnight, you can thank a law from 1752.",
+   "q": 3,
+   "start": 34.782,
+   "end": 38.805166666666665
+  }
+ ],
+ "total": 39.905166666666666
+}

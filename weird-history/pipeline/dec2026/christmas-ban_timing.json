@@ -1,0 +1,53 @@
+{
+ "timing": [
+  {
+   "text": "Christmas was once against the law in Massachusetts.",
+   "q": 0,
+   "start": 0.35,
+   "end": 3.42475
+  },
+  {
+   "text": "In 1659, the Puritan leaders of the Massachusetts Bay Colony banned celebrating it.",
+   "q": 1,
+   "start": 3.92475,
+   "end": 10.286583333333333
+  },
+  {
+   "text": "They saw it as an excuse for wild partying, with no basis in the Bible.",
+   "q": 2,
+   "start": 10.786583333333333,
+   "end": 15.452666666666666
+  },
+  {
+   "text": "Anyone caught feasting or skipping work on Christmas could be fined five shillings.",
+   "q": 3,
+   "start": 15.952666666666666,
+   "end": 20.931958333333334
+  },
+  {
+   "text": "The ban lasted twenty-two years.",
+   "q": 4,
+   "start": 21.431958333333334,
+   "end": 23.282708333333336
+  },
+  {
+   "text": "In 1681, under pressure from England, the colony finally dropped it.",
+   "q": 5,
+   "start": 23.782708333333332,
+   "end": 28.841916666666666
+  },
+  {
+   "text": "Even then, many New Englanders kept treating Christmas like a normal workday for years.",
+   "q": 6,
+   "start": 29.341916666666666,
+   "end": 34.90620833333333
+  },
+  {
+   "text": "So enjoy your Christmas. It wasn't always allowed.",
+   "q": 7,
+   "start": 35.40620833333333,
+   "end": 38.718041666666664
+  }
+ ],
+ "total": 39.818041666666666
+}

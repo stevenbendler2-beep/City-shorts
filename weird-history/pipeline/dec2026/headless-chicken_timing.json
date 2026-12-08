@@ -1,0 +1,47 @@
+{
+ "timing": [
+  {
+   "text": "In 1945, a chicken in Colorado lived for eighteen months without its head.",
+   "q": 0,
+   "start": 0.35,
+   "end": 5.988958333333333
+  },
+  {
+   "text": "Farmer Lloyd Olsen chopped off the rooster's head for dinner, but the axe missed part of the brain stem.",
+   "q": 2,
+   "start": 6.488958333333333,
+   "end": 12.419958333333334
+  },
+  {
+   "text": "The rooster got up and kept walking around.",
+   "q": 2,
+   "start": 12.919958333333334,
+   "end": 15.432666666666666
+  },
+  {
+   "text": "Olsen fed him through his neck with an eyedropper.",
+   "q": 0,
+   "start": 15.932666666666666,
+   "end": 18.524124999999998
+  },
+  {
+   "text": "They named him Mike, and he went on tour, with people paying to see the headless chicken.",
+   "q": 0,
+   "start": 19.024124999999998,
+   "end": 23.839166666666664
+  },
+  {
+   "text": "He even appeared in Life magazine.",
+   "q": 3,
+   "start": 24.339166666666664,
+   "end": 26.295791666666663
+  },
+  {
+   "text": "Today, his hometown of Fruita holds a Mike the Headless Chicken festival every year.",
+   "q": 1,
+   "start": 26.795791666666663,
+   "end": 32.048125
+  }
+ ],
+ "total": 33.148125
+}

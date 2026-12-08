@@ -1,0 +1,47 @@
+{
+ "timing": [
+  {
+   "text": "In 1816, summer never came.",
+   "q": 1,
+   "start": 0.35,
+   "end": 2.8232500000000003
+  },
+  {
+   "text": "The year before, Mount Tambora in Indonesia blew up in the biggest eruption in recorded history.",
+   "q": 0,
+   "start": 3.3232500000000003,
+   "end": 9.743833333333333
+  },
+  {
+   "text": "It filled the sky with ash that blocked out sunlight around the world.",
+   "q": 0,
+   "start": 10.243833333333333,
+   "end": 14.018875
+  },
+  {
+   "text": "In New England, it snowed in June and frost killed crops in July and August.",
+   "q": 4,
+   "start": 14.518875,
+   "end": 19.356
+  },
+  {
+   "text": "In Europe, harvests failed and food prices soared.",
+   "q": 1,
+   "start": 19.856,
+   "end": 22.84791666666667
+  },
+  {
+   "text": "At a lake in Switzerland, a group of writers were stuck inside by endless storms, so they held a contest to write ghost stories.",
+   "q": 3,
+   "start": 23.34791666666667,
+   "end": 31.694291666666672
+  },
+  {
+   "text": "Eighteen-year-old Mary Shelley came up with Frankenstein.",
+   "q": 2,
+   "start": 32.19429166666667,
+   "end": 35.404375
+  }
+ ],
+ "total": 36.504375
+}

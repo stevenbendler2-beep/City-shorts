@@ -1,0 +1,47 @@
+{
+ "timing": [
+  {
+   "text": "In 1814, a tidal wave of beer crashed through the streets of London.",
+   "q": 1,
+   "start": 0.35,
+   "end": 5.035083333333333
+  },
+  {
+   "text": "At the Horse Shoe Brewery, a giant vat of beer burst open.",
+   "q": 0,
+   "start": 5.535083333333333,
+   "end": 9.341291666666667
+  },
+  {
+   "text": "It smashed into the other vats, and more than a million liters of beer exploded out of the building.",
+   "q": 3,
+   "start": 9.841291666666667,
+   "end": 15.503083333333333
+  },
+  {
+   "text": "The wave knocked down walls and flooded the homes around it.",
+   "q": 2,
+   "start": 16.003083333333333,
+   "end": 19.344375
+  },
+  {
+   "text": "Eight people died.",
+   "q": 2,
+   "start": 19.844375,
+   "end": 20.940958333333334
+  },
+  {
+   "text": "The brewery was taken to court, but a judge ruled it was an act of God.",
+   "q": 0,
+   "start": 21.440958333333334,
+   "end": 25.902583333333332
+  },
+  {
+   "text": "Breweries slowly moved away from giant wooden vats after that.",
+   "q": 3,
+   "start": 26.402583333333332,
+   "end": 30.011458333333334
+  }
+ ],
+ "total": 31.111458333333335
+}

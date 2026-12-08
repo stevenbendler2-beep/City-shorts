@@ -1,0 +1,53 @@
+{
+ "timing": [
+  {
+   "text": "In 1518, a woman in Strasbourg started dancing in the street, and she couldn't stop.",
+   "q": 0,
+   "start": 0.35,
+   "end": 6.187749999999999
+  },
+  {
+   "text": "Records call her Frau Troffea, and she danced for days.",
+   "q": 1,
+   "start": 6.687749999999999,
+   "end": 10.077416666666666
+  },
+  {
+   "text": "Within a week, dozens of people had joined her.",
+   "q": 1,
+   "start": 10.577416666666666,
+   "end": 13.171833333333332
+  },
+  {
+   "text": "By August, as many as four hundred people were caught up in it.",
+   "q": 0,
+   "start": 13.671833333333332,
+   "end": 17.204749999999997
+  },
+  {
+   "text": "City leaders decided more dancing was the cure, so they set up a stage and hired musicians.",
+   "q": 2,
+   "start": 17.704749999999997,
+   "end": 23.82158333333333
+  },
+  {
+   "text": "It only made things worse. Dancers collapsed from exhaustion.",
+   "q": 0,
+   "start": 24.32158333333333,
+   "end": 28.03983333333333
+  },
+  {
+   "text": "Finally, the dancers were taken to a shrine of Saint Vitus, and the strange plague faded away.",
+   "q": 3,
+   "start": 28.539833333333327,
+   "end": 34.52029166666666
+  },
+  {
+   "text": "To this day, nobody knows for sure what caused it.",
+   "q": 1,
+   "start": 35.02029166666666,
+   "end": 37.82366666666666
+  }
+ ],
+ "total": 38.92366666666667
+}

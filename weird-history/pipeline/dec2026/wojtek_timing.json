@@ -1,0 +1,53 @@
+{
+ "timing": [
+  {
+   "text": "During World War Two, a bear served in the Polish army.",
+   "q": 0,
+   "start": 0.35,
+   "end": 3.8277083333333333
+  },
+  {
+   "text": "In 1942, Polish soldiers adopted an orphaned bear cub and named him Wojtek.",
+   "q": 2,
+   "start": 4.327708333333333,
+   "end": 10.59375
+  },
+  {
+   "text": "Pets weren't allowed, so they officially enlisted him as a private, with his own serial number.",
+   "q": 0,
+   "start": 11.09375,
+   "end": 16.900958333333335
+  },
+  {
+   "text": "He wrestled with the troops, drank beer, and was known to eat cigarettes.",
+   "q": 0,
+   "start": 17.400958333333335,
+   "end": 21.55966666666667
+  },
+  {
+   "text": "At the Battle of Monte Cassino in 1944, soldiers said he carried heavy crates of artillery shells.",
+   "q": 3,
+   "start": 22.05966666666667,
+   "end": 29.46375
+  },
+  {
+   "text": "He was promoted to corporal, and his unit put a bear carrying a shell on its badge.",
+   "q": 0,
+   "start": 29.96375,
+   "end": 34.908125
+  },
+  {
+   "text": "After the war, he retired to the Edinburgh Zoo, where old comrades came to visit.",
+   "q": 2,
+   "start": 35.408125,
+   "end": 40.64191666666667
+  },
+  {
+   "text": "Today, statues of Wojtek stand in Scotland and Poland.",
+   "q": 1,
+   "start": 41.14191666666667,
+   "end": 44.712291666666665
+  }
+ ],
+ "total": 45.81229166666667
+}

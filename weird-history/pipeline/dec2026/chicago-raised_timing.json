@@ -1,0 +1,53 @@
+{
+ "timing": [
+  {
+   "text": "In the eighteen fifties, Chicago lifted whole buildings into the air.",
+   "q": 0,
+   "start": 0.35,
+   "end": 4.491041666666666
+  },
+  {
+   "text": "The city sat on flat, swampy ground, and its streets turned into mud.",
+   "q": 3,
+   "start": 4.991041666666666,
+   "end": 9.343374999999998
+  },
+  {
+   "text": "Water had nowhere to drain, and disease spread.",
+   "q": 3,
+   "start": 9.843374999999998,
+   "end": 12.716833333333332
+  },
+  {
+   "text": "So the city decided to raise downtown, and lay new sewers underneath.",
+   "q": 0,
+   "start": 13.216833333333332,
+   "end": 17.657041666666665
+  },
+  {
+   "text": "Crews slid hundreds of jackscrews under a building and turned them all a little at a time.",
+   "q": 1,
+   "start": 18.157041666666665,
+   "end": 23.368791666666667
+  },
+  {
+   "text": "In 1861, about five hundred men lifted the Tremont House hotel six feet, while business carried on inside.",
+   "q": 2,
+   "start": 23.868791666666667,
+   "end": 32.03208333333333
+  },
+  {
+   "text": "One of the men running those jobs was a young George Pullman, who later got rich building railroad sleeping cars.",
+   "q": 2,
+   "start": 32.53208333333333,
+   "end": 40.05166666666666
+  },
+  {
+   "text": "Chicago really did pick itself up out of the mud.",
+   "q": 0,
+   "start": 40.55166666666666,
+   "end": 43.48245833333333
+  }
+ ],
+ "total": 44.582458333333335
+}
